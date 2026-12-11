@@ -21,4 +21,4 @@ Desarrollar una solución informática en consola mediante Python que permita ge
 * `Diagramas/contraseñas 1.0.py`: Código fuente en Python.
 * `Diagramas/Generador de contraseñas Final.rap`: Diagrama de flujo en RAPTOR.
 * `Diagramas/`: Diagramas de casos de uso y arquitectura del sistema.
-* `Vídeos/`: Grabaciones explicativas y demostrativas del proyecto.****
+* `Vídeos/`: Grabaciones explicativas y demostrativas del proyecto.
